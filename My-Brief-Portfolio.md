@@ -6,5 +6,6 @@
 |4|[A Blog on VMware Training](https://www.cloudthat.com/resources/blog/vmware-training-in-bangalore)|CloudThat Technologies|
 |5|[VMware Certifications Blog](https://www.cloudthat.com/resources/blog/vmware-certifications-help-your-career-transformation)|CloudThat Technologies|
 |6|[Interactive Displays](https://www.aidio.in/gesture-based-interactions/#page-content)|Aidio Blogs|
+|7| Tutorial on Markdown Language|Self Learning| 
 
 
