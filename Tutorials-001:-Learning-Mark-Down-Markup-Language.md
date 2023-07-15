@@ -8,7 +8,7 @@
 
 You can create `h1,h2,h3,h4,h5,h6`level headers in the Markdown language
 
-Code Snippet for Headers...
+Code Snippet for creating Headers...
 
 ```` 
 # Earth is my Habitat (H1)
