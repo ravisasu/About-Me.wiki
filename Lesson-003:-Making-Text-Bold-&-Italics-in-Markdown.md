@@ -1,4 +1,4 @@
-## This Lesson illustrates with simple examples how to create bold and italics text
+## This Lesson illustrates with simple examples on how to format text in bold and italics.
 
 Code Syntax-001:
 ```
