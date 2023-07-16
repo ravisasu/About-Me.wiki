@@ -2,9 +2,9 @@
 
 Code Syntax:
 ```
-![Taj Mahal](https://www.istockphoto.com/photos/india)
+![Taj Mahal](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
 ```
 Markdown in Action: (Output)
-![Taj Mahal](https://www.istockphoto.com/photos/india)
+![Taj Mahal](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
 
 
