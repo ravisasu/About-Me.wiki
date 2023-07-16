@@ -33,3 +33,4 @@ __Making text Bold__
 > Note: Use Single '_' on either side of the text to make it italics  
         and use Double '__' on either side of the text to make it bold
 
+[Navigate to the Fourth Lesson](https://github.com/ravisasu/About-Me/wiki/Lesson-004%3A-Creating-Inline-Code-and-Code-Blocks/_edit)
