@@ -1,6 +1,6 @@
 
 
-# Lesson 1: Using Headers in Markdown
+# This lesson explains how to work with different Headers in Markdown
 
 You can create `h1,h2,h3,h4,h5,h6`level headers in the Markdown language
 
