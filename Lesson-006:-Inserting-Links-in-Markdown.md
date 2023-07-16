@@ -15,7 +15,7 @@ Code Syntax:
 
 ```
    The second most popular search engine is [MSB]
-   [MSB]:(https://bing.com)
+   [MSB]:https://bing.com
 ```
 Markdown in Action: (Output)
 
