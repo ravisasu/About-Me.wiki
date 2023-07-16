@@ -19,6 +19,7 @@ Code Syntax:
 ```
 Markdown in Action: (Output)
 
-The second most popular search engine is [MSB]
-   [MSB]:(https://bing.com)
+The second most popular search engine is [MSB]  
+
+   [MSB]:https://bing.com
 
