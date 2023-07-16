@@ -18,4 +18,5 @@ Markdown in Action: (Output)
    |London|Sydney|Melbourne|Berlin|
 > First, define Column Headers with the number of columns required. Next, write the actual contents of the table.  
 In this example, we have defined 4 Columns and provided three rows of data.
+[Navigate to the Sixth Lesson](https://github.com/ravisasu/About-Me/wiki/Lesson-006:-Inserting-Links-in-Markdown)
  
