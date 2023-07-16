@@ -2,9 +2,10 @@
 
 Code Syntax:
 ```
-![Taj Mahal](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
+![Basket Ball](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
 ```
-Markdown in Action: (Output)
-![Taj Mahal](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
+Markdown in Action: (Output)  
 
+![Basket Ball](https://github.com/ravisasu/About-Me/blob/main/Sample.png)
 
+> To insert Images, type an "!" Exclamatory symbol, followed by "[]" brackets, followed by "()" parentheses with the address of the image. 
