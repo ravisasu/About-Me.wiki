@@ -21,5 +21,8 @@ Markdown in Action: (Output)
 
 The second most popular search engine is [MSB]  
 
-   [MSB]:https://bing.com
+   [MSB]:https://bing.com  
+
+
+[Navigate to the Seventh Lesson](https://github.com/ravisasu/About-Me/wiki/Lesson-007:-Insert-Images-in-Markdown)
 
