@@ -10,4 +10,4 @@ Code Syntax is:
 
 > Note: You can create Quote Blocks using '>' symbol
 
- [Navigate to the Third Lesson)(https://github.com/ravisasu/About-Me/wiki/Lesson-003:-Making-Text-Bold-&-Italics-in-Markdown)
+ [Navigate to the Third Lesson](https://github.com/ravisasu/About-Me/wiki/Lesson-003:-Making-Text-Bold-&-Italics-in-Markdown)
